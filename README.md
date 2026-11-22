@@ -37,7 +37,7 @@ Requires Node 22+.
 ```bash
 npm ci
 npm run dev      # local dev server
-bash check.sh    # format check, lint, typecheck, tests, build
+bash check.sh    # format check, lint, typecheck, tests, build, bundle budget
 ```
 
 ## Demo
@@ -62,7 +62,7 @@ bash check.sh    # format check, lint, typecheck, tests, build
 - [x] Product UI, shortcuts, light/dark
 - [x] Audio file analysis
 - [ ] Playwright e2e
-- [ ] Screenshots, accessibility and performance budgets
+- [~] Accessibility and performance budgets (static a11y tests and gzip bundle budget done; screenshots and axe in a browser open)
 
 ## License
 

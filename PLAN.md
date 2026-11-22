@@ -19,3 +19,5 @@ Seven-day arc. Every milestone has acceptance criteria that can be checked by a 
 - PWA install and offline support
 
 Day 6 status: audio-file analysis and the <5 ms frame benchmark are done; the Playwright e2e (fake audio device) is still open, hence `[~]`.
+
+Day 7 progress: bundle-size budget (`scripts/budget.mjs`, run by `check.sh`) and static accessibility tests on `index.html` are done. Still open: Playwright e2e (needs network to install), axe run in a browser, screenshots, v0.1.0 tag.

@@ -49,3 +49,10 @@ Newest entries at the bottom. Each entry records what actually changed, what was
 - Learned: with 3 harmonics at 1/h in the test tones, C and F came out as Cmaj7/Fmaj7, the leakage already noted in the README. I used 2-harmonic tones in these tests rather than loosen assertions; real recordings will show this limit.
 - Not done: Playwright is not installed here (no network), so the e2e for tuner/chord flows and the file-drop DOM path are unverified in a browser. Marked Day 6 as partial `[~]`.
 - Next: add Playwright with a fake audio device and e2e flows (finish Day 6), then Day 7 polish.
+
+## 2026-11-22 — Day 7 (partial)
+
+- Playwright still cannot be installed offline, so the e2e remains open. I did the Day 7 items that need no browser: `scripts/budget.mjs` fails `check.sh` if gzip JS/CSS/HTML exceed 20/6/6 KiB (currently 6.2/1.1/1.2 KiB), and `tests/a11y-static.test.ts` checks `index.html` (lang, title, unique ids, heading order, typed buttons, labelled controls, meter attributes, named lists, alert region).
+- Learned: no `@types/node` here, so the static test imports the HTML via Vite's `?raw` with a small ambient declaration, and ESLint needs explicit globals for the `.mjs` script.
+- These static checks are not a substitute for axe or a real screen reader; contrast and focus order are unchecked.
+- Next: when network is available, add Playwright with a fake audio device and e2e flows, run axe, take screenshots, tag v0.1.0.
